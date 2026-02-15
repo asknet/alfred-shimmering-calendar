@@ -1,0 +1,5 @@
+.git/
+prefs.plist
+
+# Override global ignore for info.plist (needed for Alfred workflows)
+!info.plist
